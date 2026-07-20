@@ -1,0 +1,16 @@
+# Large raw data — exceeds GitHub's 100MB file limit; fetch via the command in the README.
+data/creditcard.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
